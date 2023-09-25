@@ -15,7 +15,7 @@ Data dapat berupa angka, teks, gambar, suara, atau jenis informasi lainnya yang 
 * Gambar: [Link ke Gambar](https://chat.openai.com/c/url_gambar)
 * Suara: [Link ke File Audio](https://chat.openai.com/c/url_audio)
 
-Dalam kelas ini, contoh data dapat berupa seperti ini:
+Contoh data dapat berupa seperti ini:
 | Nama |Nim  |Sks yang diambil |
 |--|--|--|
 | Doni | 1203210005 | 24 |
