@@ -121,5 +121,7 @@ Hal ini pasti rentan akan keamanan. Pasti kalian pernah juga mendengar jika bany
 
 * Setelah itu klik `Go` untuk menyimpan perubahan
 
+## Import Database atau Membuat Database Baru
+kali ini kita akan mencoba menambahkan database yang sudah ada atau membuat database baru pada phpmyadmin. Untuk file Contoh Database dapat diakses pada link berikut
 
 
