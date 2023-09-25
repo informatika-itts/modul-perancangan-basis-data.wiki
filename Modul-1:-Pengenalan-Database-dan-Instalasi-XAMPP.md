@@ -93,6 +93,8 @@ Terdapat beberapa macam database yang ada saat ini. Database ini terbagi bagi ka
 
 Keamanan sangatlah penting dalam dunia database. Database diibaratkan seperti brangkas penyimpanan dokumen rahasia yang perlu dijaga. Kalian pasti tidak rela jika brangkas dokumen rahasia tersebut tidak terdapat pengaman, atau pengelola/pengakses brangkas tersebut tidak diatur. Sama, dalam dunia database kalian perlu untuk mengatur keamanan dari database kalian, mulai dari siapa yang berhak mengakses database tersebut, kemudian hak akses apa saja yang diberikan.
 
+### Username dan Password
+
 berikut adalah contoh sederhana dari pengaturan hak akses dan keamanan :
 * Pergi kehalaman `home` phpmyadmin
 
@@ -120,6 +122,52 @@ Hal ini pasti rentan akan keamanan. Pasti kalian pernah juga mendengar jika bany
     ![isi password](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-5.png)
 
 * Setelah itu klik `Go` untuk menyimpan perubahan
+
+Untuk menerapkan keamanan tadi, kalian dapat menyetel file config dari phpmyadmin. karena sebelumnya phpmyadmin akan melakukan login secara otomatis. Untuk mengatur file confignya, kalian dapat mengikuti langkah-langkah berikut:
+* pergi ke folder instalasi xampp kamu, kemudian pilih folder phpmyadmin
+
+    ![folder config phpmyadmin](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-15.png)
+
+* kemudian pilih file `config.inc`, silahkan buka file dengan text editor atau IDE
+
+    ![config.inc](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-16.png)
+
+* kemudian ubah `auth_type` menjadi `cookie` yang sebelumnya adalah `config`
+
+    ![ubah auth](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-17.png)
+
+* kemudian simpan perubahan dari file tersebut dengan `ctrl + s`
+
+kemudian ketika kamu membuka ulang atau merefresh page phpmyadmin di browser akan tampil seperti ini
+
+    ![tampilan baru](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-18.png)
+
+> dengan begini database akan jauh lebih aman.
+
+kamu bisa menginputkan username dan password yang telah kamu buat sebelumnya `(pastikan menginputkan dengan benar)`.
+
+> setelah melakukan login kamu akan melihat halaman home dari phpmyadmin
+
+### Hak Akses
+
+Untuk menambahkan akun atau hak akses tertentu pada suatu akun dapat dilakukan dengan langkah-langkah berikut:
+* Pilih menu `User accounts`
+
+    ![menu user accounts](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-2.png)
+
+* disini terdapat list user atau akun
+
+    ![list user](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-19.png)
+
+* untuk menambahkan akun, klik `add user account`
+
+    ![add user](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-20.png)
+
+* kemudian isi semua data, seperti `username`, `hostname`, `password`, `privilage`, dan lain-lain
+
+    ![input data akun](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-21.png)
+
+* setelah selesai klik `Go` pada bagian kiri bawah halaman
 
 ## Import Database atau Membuat Database Baru
 kali ini kita akan mencoba menambahkan database yang sudah ada atau membuat database baru pada phpmyadmin. Untuk file Contoh Database dapat diakses pada link berikut : https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/source-code-praktikum/praktikum-1/mahasiswa.sql
@@ -165,7 +213,7 @@ Untuk melakukan query terdapat 2 cara yaitu dapat menggunakan `console` yang ada
 
     ![tampilan console](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-13.png)
 
-jika menggunakan software tambahan seperti `datagrip` kalian bisa menuju website berikut https://www.jetbrains.com/datagrip/
+jika menggunakan software tambahan seperti `datagrip` kalian bisa menuju website berikut https://www.jetbrains.com/datagrip/ . Kalian dapat mendownload dan menginstallnya jika ingin menggunakan aplikasi tambahan ini.
 * berikut adalah tampilannya
 
     ![datagrip](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-14.png)
