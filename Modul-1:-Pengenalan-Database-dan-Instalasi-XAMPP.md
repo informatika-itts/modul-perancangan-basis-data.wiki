@@ -61,7 +61,8 @@
 ````
 data adalah kenyataan untuk menggambarkan suatu kejadian serta,
 merupakan suatu bentuk yang masih mentah dan belum dapat bercerita banyak
-sehingga perlu diolah lebih lanjut melalui suatu model untuk menghasilkan informasi. (Tata Sutabri, dalam buku Konsep Sistem Informasi)
+sehingga perlu diolah lebih lanjut melalui suatu model untuk menghasilkan informasi. 
+(Tata Sutabri, dalam buku Konsep Sistem Informasi)
 ````
 Data dapat berupa angka, teks, gambar, suara, atau jenis informasi lainnya yang dapat direkam. Contoh data termasuk:
 
@@ -109,11 +110,11 @@ Disini kalian telah melihat daftar akun user yang dapat mengakses database kalia
 `Password : <no password>`
 
 Hal ini pasti rentan akan keamanan. Pasti kalian pernah juga mendengar jika banyak database-database yang terekspos karena kurangnya keamanan. Agar lebih aman kalian bisa menambahkan password pada user `root`.
-* pilih menu `edit privilages` pada user 'root' dengan hostname 'localhost'
+* pilih menu `edit privilages` pada user `root` dengan hostname `localhost`
 
     ![menu edit previlages](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-3.png)
 
-* pilih menu `change password'
+* pilih menu `change password`
 
     ![change password](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-4.png)
 
