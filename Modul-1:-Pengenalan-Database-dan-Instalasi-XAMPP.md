@@ -89,3 +89,23 @@ Dalam penataan berkas/data tersebut kita juga tidak semena-mena menempatkan berk
 Terdapat beberapa macam database yang ada saat ini. Database ini terbagi bagi karena fungsionalitas dari database tersebut. Untuk macam-macam database dapat dilihat pada link berikut : https://www.geeksforgeeks.org/types-of-databases/
 
 # Hands-on
+## Hak Akses
+
+Hak akses sangatlah penting dalam dunia database. Database diibaratkan seperti brangkas penyimpanan dokumen rahasia yang perlu dijaga. Kalian pasti tidak rela jika brangkas dokumen rahasia tersebut tidak terdapat pengaman, atau pengelola berangkas tersebut tidak diatur. Sama, dalam dunia database kalian perlu untuk mengatur keamanan dari database kalian, mulai dari siapa yang berhak mengakses database tersebut, kemudian hak akses apa saja yang diberikan.
+
+berikut adalah contoh sederhana dari pengaturan hak akses dan keamanan :
+* Pergi kehalaman `home` phpmyadmin
+* Pilih menu `User accounts`
+
+Disini kalian telah melihat daftar akun user yang dapat mengakses database kalian. Akun User Default yang disediakan adalah
+`Username : root`
+`Password : <no password>`
+
+Hal ini pasti rentan akan keamanan. Pasti kalian pernah juga mendengar jika banyak database-database yang terekspos karena kurangnya keamanan. Agar lebih aman kalian bisa menambahkan password pada user `root`.
+* pilih menu `edit privilages` pada user 'root' dengan hostname 'localhost'
+* pilih menu `change password'
+* isikan password kalian `(pastikan password kuat, aman, dan mudah diingat)`
+* Setelah itu klik `Go` untuk menyimpan perubahan
+
+
+
