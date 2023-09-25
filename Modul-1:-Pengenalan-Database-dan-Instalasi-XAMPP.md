@@ -10,6 +10,7 @@
 - Buka file installer dan apabila muncul peringatan seperti di bawah ini, Klik `OK`
 ![langkah-install-1](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-2.jpeg?raw=true)
 - Klik `next`
+
 ![langkah-install-2](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-3.PNG?raw=true)
 ![langkah-install-3](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-4.PNG?raw=true)
 # Pengenalan Database
