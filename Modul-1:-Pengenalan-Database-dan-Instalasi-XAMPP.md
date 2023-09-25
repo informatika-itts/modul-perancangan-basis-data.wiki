@@ -139,9 +139,9 @@ Untuk menerapkan keamanan tadi, kalian dapat menyetel file config dari phpmyadmi
 
 * kemudian simpan perubahan dari file tersebut dengan `ctrl + s`
 
-kemudian ketika kamu membuka ulang atau merefresh page phpmyadmin di browser akan tampil seperti ini
+![halaman utama](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-18.png)
 
-    ![tampilan baru](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-18.png)
+kemudian ketika kamu membuka ulang atau merefresh page phpmyadmin di browser akan tampil seperti gambar diatas.
 
 > dengan begini database akan jauh lebih aman.
 
