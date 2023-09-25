@@ -3,22 +3,34 @@
 2. Pengenalan Database
 
 # Instalasi XAMPP
-1. Download XAMPP sesuai dengan OS yang dipakai pada link berikut [Download XAMPP](https://www.apachefriends.org/download.html)
-
+1. Download XAMPP sesuai dengan OS yang dipakai pada link berikut [Download XAMPP](https://www.apachefriends.org/download.html).
 ![Tampilan Website Download XAMPP](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-1.jpg?raw=true)
 2. Pilih XAMPP dengan versi PHP terbaru (8.24) ~(25/09/2023).
 3. Setelah berhasil didownload, lakukan instalasi seperti petunjuk di bawah ini.
 - Buka file installer dan apabila muncul peringatan seperti di bawah ini, Klik `OK`
-
 ![langkah-install-1](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-2.jpeg?raw=true)
-
-- Klik `next`
+- Klik `next`.
 
 ![langkah-install-2](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-3.PNG?raw=true)
-
-- Untuk pemilihan komponen dapat mengikuti pilihan default yang ada, kemudian klik `next`
-
 ![langkah-install-3](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-4.PNG?raw=true)
+- Pilih direktori untuk menyimpan (disarankan default) lalu klik `next`.
+![langkah-install-4](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-5.PNG?raw=true)
+- Klik `next`.
+
+![langkah-install-5](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-6.PNG?raw=true)
+![langkah-install-6](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-7.PNG?raw=true)
+- Tunggu proses instalasi hingga selesai dan klik `next` jika sudah selesai
+![langkah-install-7](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-8.PNG?raw=true)
+- Klik `finish` dan akan tampil XAMPP control panel.
+![langkah-install-8](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-9.PNG?raw=true)
+- Klik `start` pada Apache dan MySQL.
+![langkah-install-9](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-10.PNG?raw=true)
+- Buka browser dan ketikkan URL [localhost/dashboard/phpinfo.php](localhost/dashboard/phpinfo.php). Apabila PHP Version sudah sesuai dengan yang kita download, maka proses instalasi telah berhasil.
+![langkah-install-10](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-11.PNG?raw=true)
+- Kembali ke XAMPP control panel dan klik `Admin` pada MySQL untuk membuka laman phpmyadmin. Atau dapat dengan mengetikkan URL (localhost/phpmyadmin).
+![langkah-install-11](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-12.PNG?raw=true)
+- Muncul tampilan seperti gambar di bawah dan proses instalasi selesai.
+![langkah-install-12](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-13.PNG?raw=true)
 
 # Pengenalan Database
 ## Data
