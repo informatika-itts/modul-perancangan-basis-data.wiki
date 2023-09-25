@@ -1,6 +1,8 @@
 # Daftar Isi
 1. Instalasi XAMPP
 2. Pengenalan Database
+3. Hands-on
+4. Database Relasional
 
 # Instalasi XAMPP
 1. Download XAMPP sesuai dengan OS yang dipakai pada link berikut [Download XAMPP](https://www.apachefriends.org/download.html).
@@ -85,3 +87,5 @@ Dalam Dunia nyata kita lebih sering menyimpan data data seperti kartu keluarga, 
 Dalam penataan berkas/data tersebut kita juga tidak semena-mena menempatkan berkas/data tersebut. Kita dapat mengkategorikannya berdasarkan jenis, nama, tanggal pembuatan atau yang lainnya. Hal ini dilakukan bukan tanpa alasan, karena kita ingin ketika kita sedang mencari data tersebut dapat menemukannya dengan mudah.
 
 Terdapat beberapa macam database yang ada saat ini. Database ini terbagi bagi karena fungsionalitas dari database tersebut. Untuk macam-macam database dapat dilihat pada link berikut : https://www.geeksforgeeks.org/types-of-databases/
+
+# Hands-on
