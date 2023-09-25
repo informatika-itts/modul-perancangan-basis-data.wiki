@@ -8,6 +8,7 @@
 ![Tampilan Website Download XAMPP](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/instal-xampp/langkah-1.jpg?raw=true)
 2. Pilih XAMPP dengan versi PHP terbaru (8.24) ~(25/09/2023).
 
+
 3. Setelah berhasil didownload, lakukan instalasi seperti petunjuk di bawah ini.
 - Buka file installer dan apabila muncul peringatan seperti di bawah ini, Klik `OK`
 
