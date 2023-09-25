@@ -170,26 +170,8 @@ Untuk menambahkan akun atau hak akses tertentu pada suatu akun dapat dilakukan d
 
 * setelah selesai klik `Go` pada bagian kiri bawah halaman
 
-## Import Database atau Membuat Database Baru
-kali ini kita akan mencoba menambahkan database yang sudah ada atau membuat database baru pada phpmyadmin. Untuk file Contoh Database dapat diakses pada link berikut : https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/source-code-praktikum/praktikum-1/mahasiswa.sql
-
-* Setelah mendowload file `mahasiswa.sql`, pergi ke halaman `home` phpmyadmin
-* Pilih menu `import`
-
-    ![import](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-6.png)
-
-* klik `Choose File`, kemudian pilih file `mahasiswa.sql` yang telah di download tadi
-
-    ![file chose](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-7.png)
-
-    ![add file](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-8.png)
-
-* kemudian pilih `open`
-* scroll kebawah, kemudian pilih `import`
-
-    ![klik import](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-9.png)
-
-Kita telah menambahkan database yang sudah dibuat ke dalam phpmyadmin, jika kita ingin membuat database baru dapat menggunakan langkah-langkah berikut:
+## Membuat Database Baru
+Jika kita ingin membuat database baru dapat menggunakan langkah-langkah berikut:
 * klik `new`
 
     ![klik new](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-10.png)
