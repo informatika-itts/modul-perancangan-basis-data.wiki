@@ -122,6 +122,30 @@ Hal ini pasti rentan akan keamanan. Pasti kalian pernah juga mendengar jika bany
 * Setelah itu klik `Go` untuk menyimpan perubahan
 
 ## Import Database atau Membuat Database Baru
-kali ini kita akan mencoba menambahkan database yang sudah ada atau membuat database baru pada phpmyadmin. Untuk file Contoh Database dapat diakses pada link berikut
+kali ini kita akan mencoba menambahkan database yang sudah ada atau membuat database baru pada phpmyadmin. Untuk file Contoh Database dapat diakses pada link berikut : https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/source-code-praktikum/praktikum-1/mahasiswa.sql
+
+* Setelah mendowload file `mahasiswa.sql`, pergi ke halaman `home` phpmyadmin
+* Pilih menu `import`
+* Pilih file `mahasiswa.sql` yang telah di download tadi
+* kemudian pilih `open`
+* scroll kebawah, kemudian pilih `import`
+
+Kita telah menambahkan database yang sudah dibuat ke dalam phpmyadmin, jika kita ingin membuat database baru dapat menggunakan langkah-langkah berikut:
+* klik `new`
+* Ketikkan nama dari database kita `(jangan gunakan nama database yang telah digunakan)`
+* kemudian klik `create`
+
+> selamat anda sudah membuat database baru.
+
+## Cara Query Database
+**Query database** adalah permintaan atau perintah yang digunakan untuk mengambil atau memanipulasi data dari sebuah basis data (database). Query digunakan untuk berinteraksi dengan basis data, mengekstrak informasi yang diperlukan, memasukkan data baru, memperbarui data yang ada, atau menghapus data dari basis data. Query database umumnya ditulis dalam bahasa query khusus, seperti SQL (Structured Query Language).
+
+Untuk melakukan query terdapat 2 cara yaitu dapat menggunakan `console` yang ada pada phpmyadmin atau menggunakan software pendukung seperti `datagrip`.
+* `console` phpmyadmin dapat diakses dengan menekan `console` yang ada pada bagian bawah halaman
+* berikut adalah tampilannya dengan contoh query yaitu `SELECT * FROM mahasiswa` atau `DROP TABLE mahasiswa`
+
+jika menggunakan software tambahan seperti `datagrip` kalian bisa menuju website berikut https://www.jetbrains.com/datagrip/
+* berikut adalah tampilannya
+
 
 
