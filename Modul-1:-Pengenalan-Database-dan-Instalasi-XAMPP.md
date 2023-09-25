@@ -219,5 +219,40 @@ jika menggunakan software tambahan seperti `datagrip` kalian bisa menuju website
 
     ![datagrip](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-14.png)
 
+## Database Relasional
+Database relasional adalah jenis database yang didasarkan pada model data relasional. Berikut adalah beberapa konsep dasar yang ada dalam database relasional:
+
+1. *Tabel (Table)*: Tabel adalah struktur dasar dalam database relasional. Ini digunakan untuk mengorganisir data menjadi baris dan kolom. Setiap tabel mewakili jenis entitas atau item tertentu, seperti tabel "Mahasiswa" untuk menyimpan data mahasiswa.
+
+    ![tabel](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/tabel_mahasiswa.PNG?raw=true)
+2. *Baris (Row)*: Setiap baris dalam tabel disebut juga sebagai "record" atau "tuple." Ini mewakili satu entitas atau item individu dalam dataset dan berisi data yang terkait dengan entitas tersebut.
+
+    ![baris](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/baris.PNG?raw=true)
+3. *Kolom (Column)*: Kolom dalam tabel adalah atribut atau karakteristik yang mendefinisikan data yang disimpan dalam tabel. Misalnya, dalam tabel "Mahasiswa", kolom  mencakup nim, nama, alamat, dan sebagainya.
+
+    ![kolom](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/kolom.PNG?raw=true)
+4. *Kunci Utama (Primary Key)*: Kunci utama adalah satu atau lebih kolom dalam tabel yang memiliki nilai unik untuk setiap baris dalam tabel. Ini digunakan untuk mengidentifikasi setiap baris secara unik. Misalnya, NIM dapat berfungsi sebagai kunci utama dalam tabel "Mahasiswa" karena NIM antar mahasiswa bernilai unik atau tidak mungkin sama.
+
+    ![pk](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/primary-key.PNG?raw=true)
+5. *Kunci Asing (Foreign Key)*: Kunci asing adalah kolom dalam tabel yang mengacu pada kunci utama di tabel lain. Ini digunakan untuk menghubungkan atau merelasikan dua tabel. Misalnya, dalam hubungan antara tabel "Mahasiswa" dan "Mata_Kuliah," kunci asing dapat digunakan untuk menghubungkan Mahasiswa dengan Mata Kuliah yang bersangkutan. Dalam kasus ini, mahasiwa dan mata kuliah memiliki Primary key-Nya masing-masing, untuk membuat relasi antar mahasiswa dan mata kuliah, primary key dari tabel mata kuliah akan menjadi foreign key dari tabel mahasiswa. Sehingga akan terbentuk relasi Mahasiswa mengambil Mata Kuliah dengan kode_mata_kuliah x.
+
+    ![tabel_mata_kuliah](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/tabel_mata_kuliah.PNG?raw=true)
+
+    ![fk](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/foreign_key.PNG?raw=true)
+6. **Indeks (Index)**: Indeks adalah struktur data yang digunakan untuk meningkatkan kecepatan pencarian dan akses ke data dalam tabel. Indeks biasanya dibuat pada salah satu atau beberapa kolom dalam tabel.
+
+7. **Query**: Query adalah perintah yang digunakan untuk mengambil, menyisipkan, memperbarui, atau menghapus data dari tabel dalam database relasional. Bahasa yang umum digunakan untuk menulis query adalah SQL (Structured Query Language).
+
+    ![query](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/query.PNG?raw=true)
+8. **Skema (Schema)**: Skema adalah struktur tabel, hubungan, dan konstrain data dalam database. Ini mendefinisikan bagaimana data diorganisir dalam database, termasuk tipe data untuk setiap kolom, kunci utama, kunci asing, dan lainnya.
+
+    ![skema](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/skema.PNG?raw=true)
+9. **Transaksi (Transaction)**: Transaksi adalah unit kerja yang melibatkan satu atau lebih operasi database. Transaksi harus memiliki sifat-sifat ACID (Atomicity, Consistency, Isolation, Durability) untuk memastikan integritas dan konsistensi data.
+
+10. **Normalisasi**: Normalisasi adalah proses desain database yang bertujuan untuk mengurangi redundansi data dan meningkatkan integritas data. Ini melibatkan pemisahan data menjadi beberapa tabel dan penggunaan kunci asing untuk mempertahankan hubungan antar tabel.
+
+11. **Integritas Data**: Integritas data adalah prinsip yang memastikan bahwa data dalam database adalah akurat, konsisten, dan valid. Ini dapat dijaga melalui penggunaan kunci utama, kunci asing, dan konstrain data.
+
+12. **Triggers dan Prosedur Penyimpanan**: Database relasional dapat memiliki triggers (kode yang dijalankan secara otomatis saat peristiwa tertentu terjadi) dan prosedur penyimpanan (blok kode yang dapat dipanggil untuk melakukan operasi tertentu dalam database).
 
 
