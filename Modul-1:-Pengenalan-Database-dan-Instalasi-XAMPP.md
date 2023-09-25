@@ -219,7 +219,7 @@ jika menggunakan software tambahan seperti `datagrip` kalian bisa menuju website
 
     ![datagrip](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-14.png)
 
-## Database Relasional
+# Database Relasional
 Database relasional adalah jenis database yang didasarkan pada model data relasional. Berikut adalah beberapa konsep dasar yang ada dalam database relasional:
 
 1. *Tabel (Table)*: Tabel adalah struktur dasar dalam database relasional. Ini digunakan untuk mengorganisir data menjadi baris dan kolom. Setiap tabel mewakili jenis entitas atau item tertentu, seperti tabel "Mahasiswa" untuk menyimpan data mahasiswa.
