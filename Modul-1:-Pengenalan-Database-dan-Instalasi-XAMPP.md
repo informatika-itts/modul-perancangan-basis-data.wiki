@@ -95,7 +95,12 @@ Hak akses sangatlah penting dalam dunia database. Database diibaratkan seperti b
 
 berikut adalah contoh sederhana dari pengaturan hak akses dan keamanan :
 * Pergi kehalaman `home` phpmyadmin
+
+    ![halaman home](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-1.png)
+
 * Pilih menu `User accounts`
+
+    ![menu user accounts](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-2.png)
 
 Disini kalian telah melihat daftar akun user yang dapat mengakses database kalian. Akun User Default yang disediakan adalah
 `Username : root`
@@ -103,8 +108,17 @@ Disini kalian telah melihat daftar akun user yang dapat mengakses database kalia
 
 Hal ini pasti rentan akan keamanan. Pasti kalian pernah juga mendengar jika banyak database-database yang terekspos karena kurangnya keamanan. Agar lebih aman kalian bisa menambahkan password pada user `root`.
 * pilih menu `edit privilages` pada user 'root' dengan hostname 'localhost'
+
+    ![menu edit previlages](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-3.png)
+
 * pilih menu `change password'
+
+    ![change password](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-4.png)
+
 * isikan password kalian `(pastikan password kuat, aman, dan mudah diingat)`
+
+    ![isi password](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-5.png)
+
 * Setelah itu klik `Go` untuk menyimpan perubahan
 
 
