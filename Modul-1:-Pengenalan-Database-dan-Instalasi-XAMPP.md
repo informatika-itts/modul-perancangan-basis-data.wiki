@@ -235,8 +235,11 @@ Database relasional adalah jenis database yang didasarkan pada model data relasi
 
     ![pk](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/primary-key.PNG?raw=true)
 5. *Kunci Asing (Foreign Key)*: Kunci asing adalah kolom dalam tabel yang mengacu pada kunci utama di tabel lain. Ini digunakan untuk menghubungkan atau merelasikan dua tabel. Misalnya, dalam hubungan antara tabel "Mahasiswa" dan "Mata_Kuliah," kunci asing dapat digunakan untuk menghubungkan Mahasiswa dengan Mata Kuliah yang bersangkutan. Dalam kasus ini, mahasiwa dan mata kuliah memiliki Primary key-Nya masing-masing, untuk membuat relasi antar mahasiswa dan mata kuliah, primary key dari tabel mata kuliah akan menjadi foreign key dari tabel mahasiswa. Sehingga akan terbentuk relasi Mahasiswa mengambil Mata Kuliah dengan kode_mata_kuliah x.
+- Tabel mata_kuliah
 
     ![tabel_mata_kuliah](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/tabel_mata_kuliah.PNG?raw=true)
+
+- Tabel mahasiswa
 
     ![fk](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/database-relational/foreign_key.PNG?raw=true)
 6. **Indeks (Index)**: Indeks adalah struktur data yang digunakan untuk meningkatkan kecepatan pencarian dan akses ke data dalam tabel. Indeks biasanya dibuat pada salah satu atau beberapa kolom dalam tabel.
