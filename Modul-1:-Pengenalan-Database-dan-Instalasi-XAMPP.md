@@ -126,13 +126,29 @@ kali ini kita akan mencoba menambahkan database yang sudah ada atau membuat data
 
 * Setelah mendowload file `mahasiswa.sql`, pergi ke halaman `home` phpmyadmin
 * Pilih menu `import`
-* Pilih file `mahasiswa.sql` yang telah di download tadi
+
+    ![import](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-6.png)
+
+* klik `Choose File`, kemudian pilih file `mahasiswa.sql` yang telah di download tadi
+
+    ![file chose](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-7.png)
+
+    ![add file](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-8.png)
+
 * kemudian pilih `open`
 * scroll kebawah, kemudian pilih `import`
 
+    ![klik import](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-9.png)
+
 Kita telah menambahkan database yang sudah dibuat ke dalam phpmyadmin, jika kita ingin membuat database baru dapat menggunakan langkah-langkah berikut:
 * klik `new`
+
+    ![klik new](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-10.png)
+
 * Ketikkan nama dari database kita `(jangan gunakan nama database yang telah digunakan)`
+
+    ![ketik nama database](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-11.png)
+
 * kemudian klik `create`
 
 > selamat anda sudah membuat database baru.
@@ -142,10 +158,17 @@ Kita telah menambahkan database yang sudah dibuat ke dalam phpmyadmin, jika kita
 
 Untuk melakukan query terdapat 2 cara yaitu dapat menggunakan `console` yang ada pada phpmyadmin atau menggunakan software pendukung seperti `datagrip`.
 * `console` phpmyadmin dapat diakses dengan menekan `console` yang ada pada bagian bawah halaman
+
+    ![console](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-12.png)
+
 * berikut adalah tampilannya dengan contoh query yaitu `SELECT * FROM mahasiswa` atau `DROP TABLE mahasiswa`
+
+    ![tampilan console](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-13.png)
 
 jika menggunakan software tambahan seperti `datagrip` kalian bisa menuju website berikut https://www.jetbrains.com/datagrip/
 * berikut adalah tampilannya
+
+    ![datagrip](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/assets-praktikum/praktikum-1/hands-on/gambar-14.png)
 
 
 
