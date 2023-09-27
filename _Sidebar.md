@@ -1,2 +1,2 @@
 [Home](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki)
-* 
+* [MODUL 1 : Pengenalan database dan installasi XAMPP](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-1:-Pengenalan-Database-dan-Instalasi-XAMPP)
