@@ -8,8 +8,7 @@
     - Kardinalitas
     - Agregasi
 - Normalisasi
-- Merancang Database dengan ERD
-- Membuat Model Database dengan UML
+- Membuat model database relasional dengan ERD
 - Mysql/MariaDB
     - Syntax Mysql/MariaDB
     - Tipe data pada Mysql/MariaDB
