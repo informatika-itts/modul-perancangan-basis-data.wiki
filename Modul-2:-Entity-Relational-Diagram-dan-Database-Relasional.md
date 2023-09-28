@@ -2,17 +2,27 @@
 - Entity Relational Diagram
     - Entitas
     - Atribut
-    - Primary Key
-    - Foreignkey
     - Relasi
     - Kardinalitas
     - Agregasi
-- Normalisasi
+    - Normalisasi
 - Membuat model database relasional dengan ERD
 - Mysql/MariaDB
     - Syntax Mysql/MariaDB
     - Tipe data pada Mysql/MariaDB
-    - _Data Manipulation language_
+- _Data Definition language_
     - _Constraint_
+    - CREATE
+    - ALTER
+    - DROP
+    - TRUNCATE
 - Membuat Database Relasional Pada Mysql
+- Query _SELECT_
+    - SELECT
+    - SELECT - WHERE
+    - TOP
+    - DISTINCT
+    - ORDER BY
+    - LIMIT
+- Penugasan
 
