@@ -3,7 +3,7 @@ Query SELECT di MySQL digunakan untuk mengambil data dari satu atau lebih tabel.
 
 Ada beberapa parameter yang ada di query SELECT ini, seperti SELECT, WHERE, TOP, DISTINCT, ORDER BY, dan LIMIT
 
-## 1. SELECT
+## SELECT
 Perintah SELECT pada MySql biasanya digunakan untuk menampilkan data yang berada di dalam tabel. Selain itu, fungsi SELECT juga digunakan untuk mendapatkan nilai/data dari dalam tabel.
 
 Sintaks :
