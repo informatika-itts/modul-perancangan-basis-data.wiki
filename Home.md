@@ -8,3 +8,9 @@ Repository ini berisi modul-modul praktikum mata kuliah Perancangan Basis Data P
 - Hands-on
 - Database Relasional
 ## MODUL 2: ERD dan DDL
+- Entity Relational Diagram
+- Membuat model database relasional dengan ERD
+- Mysql/MariaDB
+- _Data Definition language_
+- Membuat Database Relasional Pada Mysql
+## MODUL 3: Query _Select_ dan DML
