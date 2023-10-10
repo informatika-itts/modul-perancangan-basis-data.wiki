@@ -14,3 +14,6 @@ Repository ini berisi modul-modul praktikum mata kuliah Perancangan Basis Data P
 - _Data Definition language_
 - Membuat Database Relasional Pada Mysql
 ## MODUL 3: Query _Select_ dan DML
+- Query Select
+- _Data Manipulation Language_
+## MODUL 4: 
