@@ -17,12 +17,5 @@
     - DROP
     - TRUNCATE
 - Membuat Database Relasional Pada Mysql
-- Query _SELECT_
-    - SELECT
-    - SELECT - WHERE
-    - TOP
-    - DISTINCT
-    - ORDER BY
-    - LIMIT
 - Penugasan
 
