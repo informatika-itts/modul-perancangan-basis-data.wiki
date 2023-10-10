@@ -3,3 +3,8 @@ Repository ini berisi modul-modul praktikum mata kuliah Perancangan Basis Data P
 # Daftar Modul
 
 ### MODUL 1: Pengenalan Database dan Instalasi XAMPP
+- Instalasi XAMPP
+- Pengenalan Database
+- Hands-on
+- Database Relasional
+## MODUL 2: ERD dan DDL
