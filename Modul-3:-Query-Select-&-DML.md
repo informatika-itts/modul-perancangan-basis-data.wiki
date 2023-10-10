@@ -224,4 +224,8 @@ Buatlah database beserta isinya seperti gambar dibawah ini :
 <img width="483" alt="Screenshot 2023-10-07 at 20 44 02" src="https://github.com/informatika-itts/modul-perancangan-basis-data/assets/43565892/60a30818-0a91-40d4-8a78-5082f39df9da">
 
 Lakukan : 
-
+1. Tampilkan list dengan klausa WHERE IN antara Surabaya dan Mojokerto
+2. Tampilkan keseluruhan kolom berdasarkan nilai IPK dari terbesar ke terkecil kemudian diurutkan berdasarkan jenis kelamin L terlebih dahulu.
+3. Kerjakan melalui console!  : 
+   - Tambahkan data dirimu dengan melanjutkan urutan nim sesuai di list diatas, nama sesuai namamu sendiri, domisili sesuai dengan domisilimu sendiri, dan jenis kelaminnya. IPK silahkan dirandom. 
+   - Ubah data diri kalian pada kolom domisili menjadi "Surabaya"
