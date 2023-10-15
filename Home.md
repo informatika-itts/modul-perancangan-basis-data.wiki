@@ -13,7 +13,10 @@ Repository ini berisi modul-modul praktikum mata kuliah Perancangan Basis Data P
 - Mysql/MariaDB
 - _Data Definition language_
 - Membuat Database Relasional Pada Mysql
-## [MODUL 3](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-3:-Query-Select-&-DML)
+## [MODUL 3: Query Select dan DML](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-3:-Query-Select-&-DML)
 - Query Select
 - _Data Manipulation Language_
-## MODUL 4: 
+## MODUL 4: Joinning Table
+- Inner Join
+- Outer Join
+- Self Join
