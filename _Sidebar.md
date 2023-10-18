@@ -1,5 +1,5 @@
 [Home](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki)
-* [MODUL 1 : Pengenalan database dan installasi XAMPP](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-1:-Pengenalan-Database-dan-Instalasi-XAMPP)
+* [Modul 1 : Pengenalan database dan installasi XAMPP](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-1:-Pengenalan-Database-dan-Instalasi-XAMPP)
 * [Modul 2: Entity Relational Diagram dan Data Definition Language](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/praktikum/modul-2/Modul%202%20Entity%20Relational%20Diagram%20dan%20Relational%20D%200da83263c616492990d6b23f59dd2891.md)
 * [Modul 3: Query Select dan Data Manipulation Language](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-3:-Query-Select-&-DML)
 * [Modul 4: Joinning Table](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/praktikum/modul-4/Modul%204%20Joining%20Table%20bf36476790a14451a3052ed25bd2b536.md)
