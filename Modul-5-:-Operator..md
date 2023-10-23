@@ -194,17 +194,18 @@ reference : https://learn.microsoft.com/en-us/sql/t-sql/functions/string-functio
 ```sql
 SELECT
   CONCAT(
-    UPPER(judul_produk),
-    ' -- ',
-    LOWER(harga_produk)
-  ) AS produk
+    UPPER(nama), 
+      ' -- ', 
+      LOWER(alamat)
+  ) AS Pengiriman
 FROM
-  produk;
+  customer;
 ```
 
-Query di atas akan menggunakan operator UPPER() untuk mengubah judul produk menjadi huruf kapital dan operator LOWER() untuk mengubah harga produk menjadi huruf kecil. Operator CONCAT() akan menggabungkan kedua kolom menjadi satu string.
+Query di atas akan menggunakan operator UPPER() untuk mengubah Nama Customer menjadi huruf kapital dan operator LOWER() untuk mengubah Alamat Customer menjadi huruf kecil. Operator CONCAT() akan menggabungkan kedua kolom menjadi satu string.
 
-![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/ed075824-c7e2-42ce-83c7-0f525172b67d)
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/4a1d6553-ee82-4cb4-b528-278933e18f29)
+
 
 # Operator Tanggal dan Waktu.
 perator tanggal dan waktu digunakan untuk membandingkan atau memanipulasi data tanggal dan waktu.
