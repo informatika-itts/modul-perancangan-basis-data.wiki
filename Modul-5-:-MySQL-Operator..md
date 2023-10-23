@@ -105,7 +105,8 @@ FROM
 WHERE
   harga_produk > 50000 AND harga_produk < 150000;
 ```
-hasil : 
+hasil :
+ 
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/60f5eef2-c0cd-47cc-a5a9-0b4ec3f2b220)
 
 2. Contoh selanjutnya adalah untuk tidak menampilkan harga produk yang bernilai 799.
@@ -119,7 +120,8 @@ FROM
 WHERE
   harga_produk != 45000;
 ```
-hasil : 
+hasil :
+ 
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/005db080-7888-426a-baf6-a4cb67364d25)
 
 # Operator Logika.
@@ -167,6 +169,7 @@ WHERE
   tanggal_pembelian BETWEEN '2023-10-15' AND '2023-11-15'
 ```
 Query di atas akan menggunakan operator BETWEEN untuk mencari data pembelian dengan tanggal pembelian antara 2023-10-15 hingga 2023-11-15. 
+
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/5cd0fa36-87d8-4721-a0bf-a6f4ec68c0aa)
 
 # Operator String.
@@ -198,6 +201,7 @@ SELECT
 FROM
   produk;
 ```
+
 Query di atas akan menggunakan operator UPPER() untuk mengubah judul produk menjadi huruf kapital dan operator LOWER() untuk mengubah harga produk menjadi huruf kecil. Operator CONCAT() akan menggabungkan kedua kolom menjadi satu string.
 
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/ed075824-c7e2-42ce-83c7-0f525172b67d)
