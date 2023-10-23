@@ -188,7 +188,7 @@ LEFT | REVERSE | SUBSTRING
 LEN | RIGHT | UNICODE
 LOWER | RTRIM | UPPER
 
-reference : https://learn.microsoft.com/en-us/sql/t-sql/functions/string-functions-transact-sql?view=sql-server-ver16
+reference : https://mariadb.com/kb/en/string-functions/
 
 ### Contoh penggunaan opeator string.
 ```sql
@@ -221,7 +221,7 @@ ADDDATE | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu.
 SUBDATE | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
 TIMESTAMP | Menggabungkan tanggal dan waktu menjadi satu nilai.
 
-reference : https://learn.microsoft.com/en-us/sql/t-sql/functions/date-and-time-data-types-and-functions-transact-sql?view=sql-server-ver16
+reference : https://mariadb.com/kb/en/date-time-functions/
 
 ### Contoh penggunaan operator tanggal dan waktu.
 Misalkan ingin menghitung berapa lama waktu yang dibutuhkan untuk menyelesaikan sebuah proyek, maka bisa menggunakan operator DATEDIFF.
