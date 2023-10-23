@@ -23,3 +23,6 @@ Repository ini berisi modul-modul praktikum mata kuliah Perancangan Basis Data P
 ## [MODUL 5 : MySQL Operator](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-5-:-Operator.)
 - Operator Aritmatika
 - Operator Perbandingan
+- Operator Logika
+- Operator String
+- Operator Tanggal dan Waktu
