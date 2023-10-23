@@ -57,7 +57,8 @@ SELECT 10 % 3;
 ```
 ### Tips Menggunakan Operator Aritmatika MySQL.
 - Gunakan operator yang tepat untuk operasi yang ingin dilakukan. Misalnya, jika ingin menambahkan dua angka, gunakan operator penjumlahan (+). Jika ingin mengurangi dua angka, gunakan operator pengurangan (-).
-- Gunakan tanda kurung untuk mengelompokkan ekspresi dan memprioritaskan operasi. Misalnya, untuk menghitung 2 + 3 * 4, dapat menggunakan query berikut:
+- Gunakan tanda kurung untuk mengelompokkan ekspresi dan memprioritaskan operasi. Misalnya, untuk menghitung 
+2 + 3 * 4, dapat menggunakan query berikut:
 ```
 SELECT 2 + (3 * 4);
 ```
@@ -74,6 +75,7 @@ FROM
   produk;
 ```
 hasil : 
+
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/275b7080-650f-40d5-a9da-43e30b8db657)
 
 # Operator Perbandingan.
