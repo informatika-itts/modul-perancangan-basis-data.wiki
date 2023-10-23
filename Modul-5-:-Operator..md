@@ -217,7 +217,7 @@ Operator | Keterangan
 DATE_ADD | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu
 DATE_SUB | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
 DATEDIFF | Mengembalikan selisih antara dua tanggal atau waktu dalam satuan hari, bulan, atau tahun.
-DATE_ADD | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu.
+CURDATE | Mengembalikan tanggal terkini atau current date.
 DATE_SUB | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
 TIMESTAMP | Menggabungkan tanggal dan waktu menjadi satu nilai.
 
