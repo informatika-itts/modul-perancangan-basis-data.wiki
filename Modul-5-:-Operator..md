@@ -237,6 +237,16 @@ Query di atas akan menggunakan fungsi YEAR() untuk mendapatkan tahun dari tangga
 
 # Penugasan Modul
 
+1. Tampilkan harga produk dari tabel produk dengan diskon harga 10% khusus untuk
+produk id dengan angka ganjil.
+2. Tampilkan 5 Nama Customer dengan total pembelian terbanyak dan customer
+tersebut akan mendapatkan diskon 25%, sebutkan jumlah barang, nama barang
+yang dibeli, total pembelian, harga diskon, dan harga setelah diskon
+clue : inner join
+3. tampilkan jumlah total transaksi pada tanggal 15 Oktober 2023 atau tanggal 30
+Oktober 2023
+
+
 
 
 
