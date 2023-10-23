@@ -224,7 +224,6 @@ TIMESTAMP | Menggabungkan tanggal dan waktu menjadi satu nilai.
 reference : https://mariadb.com/kb/en/date-time-functions/ atau https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html
 
 ### Contoh penggunaan operator tanggal dan waktu.
-Misalkan ingin menghitung berapa lama waktu yang dibutuhkan untuk menyelesaikan sebuah proyek, maka bisa menggunakan operator DATEDIFF.
 ```sql
 SELECT
   id_customer,
@@ -234,6 +233,7 @@ SELECT
 FROM
   customer;
 ```
+Query di atas akan menggunakan fungsi YEAR() untuk mendapatkan tahun dari tanggal lahir customer dan tanggal saat ini, Fungsi CURDATE() untuk mengembalikan tanggal saat ini, fungsi ini menggunakan format YYYY-MM-DD. Kemudian, query akan mengurangkan kedua tahun tersebut untuk mendapatkan umur customer.
 
 # Penugasan Modul
 
