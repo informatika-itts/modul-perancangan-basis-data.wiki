@@ -227,9 +227,12 @@ reference : https://mariadb.com/kb/en/date-time-functions/ atau https://dev.mysq
 Misalkan ingin menghitung berapa lama waktu yang dibutuhkan untuk menyelesaikan sebuah proyek, maka bisa menggunakan operator DATEDIFF.
 ```sql
 SELECT
-  DATEDIFF(tanggal_selesai, tanggal_mulai) AS durasi
+  id_customer,
+  nama,
+  tanggal_lahir,
+  YEAR(CURDATE()) - YEAR(tanggal_lahir) AS umur
 FROM
-  proyek;
+  customer;
 ```
 
 # Penugasan Modul
