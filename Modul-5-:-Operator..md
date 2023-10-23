@@ -216,9 +216,9 @@ Operator | Keterangan
 -- | --
 DATE_ADD | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu
 DATE_SUB | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
-DATE_DIFF | Mengembalikan selisih antara dua tanggal atau waktu dalam satuan hari, bulan, atau tahun.
-ADDDATE | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu.
-SUBDATE | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
+DATEDIFF | Mengembalikan selisih antara dua tanggal atau waktu dalam satuan hari, bulan, atau tahun.
+DATE_ADD | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu.
+DATE_SUB | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
 TIMESTAMP | Menggabungkan tanggal dan waktu menjadi satu nilai.
 
 reference : https://mariadb.com/kb/en/date-time-functions/
