@@ -105,6 +105,7 @@ WHERE
 ```
 hasil : 
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/60f5eef2-c0cd-47cc-a5a9-0b4ec3f2b220)
+
 2. Contoh selanjutnya adalah untuk tidak menampilkan harga produk yang bernilai 799.
 ```
 SELECT
