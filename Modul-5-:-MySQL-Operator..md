@@ -39,7 +39,7 @@ Operator aritmatika MySQL terdiri dari :
 - **Sisa pembagian:** %
 ### Contoh Penggunaan Operator Aritmatika.
 Berikut adalah beberapa contoh penggunaan operator aritmatika MySQL dalam query SQL :
-```
+```sql
 # Menambahkan dua angka
 SELECT 10 + 20;
 
@@ -59,13 +59,13 @@ SELECT 10 % 3;
 - Gunakan operator yang tepat untuk operasi yang ingin dilakukan. Misalnya, jika ingin menambahkan dua angka, gunakan operator penjumlahan (+). Jika ingin mengurangi dua angka, gunakan operator pengurangan (-).
 - Gunakan tanda kurung untuk mengelompokkan ekspresi dan memprioritaskan operasi. Misalnya, untuk menghitung 
 2 + 3 * 4, dapat menggunakan query berikut:
-```
+```sql
 SELECT 2 + (3 * 4);
 ```
 Query di atas akan mengembalikan nilai 14.
 ### Contoh Studi Kasus Operator Aritmatika.
 1. Dari tabel ‘produk’, ingin menampilkan semua harga produk yang telah mengalami kenaikan sebesar 10% dari harga awal.
-```
+```sql
 SELECT
   id_produk,
   judul_produk,
@@ -95,7 +95,7 @@ Berikut adalah daftar operator perbandingan dalam MySQL :
 
 ### Contoh penggunaan operator perbandingan.
 1. Misalkan kita ingin menampilkan harga produk dari tabel ‘produk’ dengan range harga lebih kecil dari 150000 dan lebih besar dari 50000.
-```
+```sql
 SELECT
   id_produk,
   judul_produk,
@@ -110,7 +110,7 @@ hasil :
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/60f5eef2-c0cd-47cc-a5a9-0b4ec3f2b220)
 
 2. Contoh selanjutnya adalah untuk tidak menampilkan harga produk yang bernilai 799.
-```
+```sql
 SELECT
   id_produk,
   judul_produk,
@@ -142,7 +142,7 @@ OR | TRUE jika salah satu ekspresi Boolean bernilai TRUE |  
 SOME | TRUE jika beberapa dari himpunan pembandingan bernilai TRUE |  
 ### Contoh penggunaan operator logika.
 1. Misalkan ingin menampilkan judul produk dari tabel ‘produk’ yang hanya mengandung kata ‘Skintific’. maka bisa menggunakan operator LIKE.
-```
+```sql
 SELECT
   judul_produk
 FROM
@@ -156,7 +156,7 @@ hasil :
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/763e04e0-b6cb-401f-86fc-a1cf2d07c28a)
 
 2. Apabila ingin menampilkan tanggal pembelian dari tabel ‘pembelian’ yang spesifik untuk rentang tanggal ‘2023-10-15’ hingga ‘2023-11-15’
-```
+```sql
 SELECT
   id_pembelian,
   customer_id,
@@ -191,7 +191,7 @@ LOWER | RTRIM | UPPER
 reference : https://learn.microsoft.com/en-us/sql/t-sql/functions/string-functions-transact-sql?view=sql-server-ver16
 
 ### Contoh penggunaan opeator string.
-```
+```sql
 SELECT
   CONCAT(
     UPPER(judul_produk),
@@ -224,7 +224,7 @@ reference : https://learn.microsoft.com/en-us/sql/t-sql/functions/date-and-time-
 
 ### Contoh penggunaan operator tanggal dan waktu.
 Misalkan ingin menghitung berapa lama waktu yang dibutuhkan untuk menyelesaikan sebuah proyek, maka bisa menggunakan operator DATEDIFF.
-```
+```sql
 SELECT
   DATEDIFF(tanggal_selesai, tanggal_mulai) AS durasi
 FROM
