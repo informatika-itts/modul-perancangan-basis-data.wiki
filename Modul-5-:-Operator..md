@@ -16,10 +16,10 @@
 - Setalah download silahkan buat database bernama `modul5`.
 - kemudian import data database yang telah di download ke dalam database `modul5`
 
-# Apa itu Operator MySQL?
-Operator MySQL adalah simbol atau kata kunci yang digunakan untuk melakukan operasi pada data dalam database MySQL. 
+# Apa yang dimaksud Operator ?
+Operator adalah simbol atau kata kunci yang digunakan untuk melakukan operasi pada data dalam database. 
 
-Operator MySQL dapat dikategorikan menjadi beberapa jenis, yaitu: 
+Operator dapat dikategorikan menjadi beberapa jenis, yaitu: 
 
 - Operator aritmatika: digunakan untuk melakukan operasi aritmatika pada data numerik, seperti +, -, *, dan /.
 - Operator perbandingan: digunakan untuk membandingkan dua nilai, seperti =, >, <, dan >=.
@@ -30,7 +30,7 @@ Operator MySQL dapat dikategorikan menjadi beberapa jenis, yaitu:
 # Operator Aritmatika.
 Operator aritmatika adalah operator yang digunakan untuk melakukan operasi aritmatika pada data numerik, seperti penjumlahan, pengurangan, perkalian, dan pembagian. 
 
-Operator aritmatika MySQL terdiri dari :
+Operator aritmatika terdiri dari :
 
 - **Penjumlahan:** +
 - **Pengurangan:** -
@@ -81,7 +81,7 @@ hasil :
 # Operator Perbandingan.
 Operator perbandingan adalah operator yang digunakan untuk membandingkan dua nilai. Operator perbandingan dapat digunakan untuk menentukan apakah dua nilai sama, berbeda, lebih besar, lebih kecil, atau sama dengan atau kurang dari atau sama dengan.
 
-Berikut adalah daftar operator perbandingan dalam MySQL :
+Berikut adalah daftar operator perbandingan :
 
 
 |Operator | Keterangan |
@@ -207,7 +207,7 @@ Query di atas akan menggunakan operator UPPER() untuk mengubah judul produk menj
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/85007718/ed075824-c7e2-42ce-83c7-0f525172b67d)
 
 # Operator Tanggal dan Waktu.
-perator tanggal dan waktu di SQL digunakan untuk membandingkan atau memanipulasi data tanggal dan waktu.
+perator tanggal dan waktu digunakan untuk membandingkan atau memanipulasi data tanggal dan waktu.
 
 Beberapa contoh operator tanggal dan waktu : 
 
