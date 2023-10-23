@@ -188,7 +188,7 @@ LEFT | REVERSE | SUBSTRING
 LEN | RIGHT | UNICODE
 LOWER | RTRIM | UPPER
 
-reference : https://mariadb.com/kb/en/string-functions/
+reference : https://mariadb.com/kb/en/string-functions/ atau https://dev.mysql.com/doc/refman/8.0/en/string-functions.html
 
 ### Contoh penggunaan opeator string.
 ```sql
@@ -221,7 +221,7 @@ DATE_ADD | Menambahkan sejumlah hari, bulan, atau tahun ke tanggal atau waktu.
 DATE_SUB | Mengurangi sejumlah hari, bulan, atau tahun dari tanggal atau waktu.
 TIMESTAMP | Menggabungkan tanggal dan waktu menjadi satu nilai.
 
-reference : https://mariadb.com/kb/en/date-time-functions/
+reference : https://mariadb.com/kb/en/date-time-functions/ atau https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html
 
 ### Contoh penggunaan operator tanggal dan waktu.
 Misalkan ingin menghitung berapa lama waktu yang dibutuhkan untuk menyelesaikan sebuah proyek, maka bisa menggunakan operator DATEDIFF.
