@@ -4,3 +4,4 @@
 * [Modul 3: Query Select dan Data Manipulation Language](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-3:-Query-Select-&-DML)
 * [Modul 4: Joinning Table](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/praktikum/modul-4/Modul%204%20Joining%20Table%20bf36476790a14451a3052ed25bd2b536.md)
 * [Modul 5 : Operator](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-5-:-Operator.)
+* [Modul 6: Column Function and Grouping](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-6:-Column-Function-dan-Grouping)
