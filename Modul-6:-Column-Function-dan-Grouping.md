@@ -136,11 +136,3 @@ SELECT DAY(GETDATE()) AS Tgl_skrg;
 # TUGAS
 Download database berikut jika database praktikum modul 4 kalian hilang : 
 https://opensource.catkay.com/down/project/mysql/12esciadw0i1-wd13fdgv
-
-1. Tampilkan rata-rata jumlah pembelian dari pembeli_id berangka ganjil dengan rentang id 10 hingga 50 dari tabel pembelian.
-
-
-2. Tampilkan 10 id_produk, judul_produk, dan total produk yang dibeli berdasarkan masing-masing id_produk dari tabel produk dengan jumlah_pembelian dari tabel pembelian (clue : LEFT JOIN)
-
-
-3. Tampilkan rata-rata produk dan nilai tertinggi dari jumlah_pembelian dari tabel pembelian berdasarkan penjualan pada bulan Oktober 2023 saja.
