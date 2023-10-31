@@ -126,9 +126,11 @@ Fungsi tanggal merupakan fungsi untuk mengambil sebagian data dari kolom bertipe
 Contohnya:
 ```javascript
 SELECT YEAR(CURRENT_TIMESTAMP) AS Tahun_skrg;
-SELECT YEAR(GETDATE()) AS Tahun_skrg;
+SELECT YEAR(GETDATE()) AS Tahun_skrg; #
+
 SELECT MONTH(CURRENT_TIMESTAMP) AS Bulan_skrg;
 SELECT MONTH(GETDATE()) AS Bulan_skrg;
+
 SELECT DAY(CURRENT_TIMESTAMP) AS Tgl_skrg;
 SELECT DAY(GETDATE()) AS Tgl_skrg;
 ```
