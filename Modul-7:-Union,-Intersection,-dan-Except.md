@@ -55,6 +55,7 @@ ORDER BY Nama ASC;
 ```
 
 Output:
+
 ![demo2](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/03dfbdb8-466d-48ab-800c-8b3577b8bb08)
 
 # 2. Intersection
