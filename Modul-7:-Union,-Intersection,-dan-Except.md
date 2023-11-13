@@ -1,7 +1,7 @@
 # Setup
 
 - Download file berikut ini: 
-[Database Modul 5](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/source-code-praktikum/praktikum-7/modul7.sql) 
+[Database Modul 7](https://github.com/informatika-itts/modul-perancangan-basis-data/blob/main/source-code-praktikum/praktikum-7/modul7.sql) 
 - Buat database modul7 dan import file yang telah didownload
 
 # 1. Union
