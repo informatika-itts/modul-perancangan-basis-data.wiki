@@ -211,7 +211,7 @@ Untuk menyempurnakan algoritma buatannya, Elang ingin mengetahui barang apa yang
 
 ![Group_2_(2)](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/073a3cec-3f38-4798-a9b9-9f3fea6d8a61)
 
-Yuli sebagai admin toko online diberi tugas oleh atasannya untuk mencari penjual yang aktif melakukan transaksi dan memiliki rating toko yang baik. Bantu Yuli untuk menemukan penjual yang setiap bulannya dapat menjual lebih dari 20 barang dan memiliki rating toko 3 atau lebih, selama bulan Oktober dan November.
+Yuli sebagai admin toko online diberi tugas oleh atasannya untuk mencari penjual yang aktif melakukan transaksi dan memiliki rating toko yang baik selama 2 bulan belakangan (Oktober dan November). Bantu Yuli untuk menemukan penjual yang setiap bulannya dapat menjual lebih dari 20 barang dan memiliki rating toko lebih dari 3.
 
 ### output
 
