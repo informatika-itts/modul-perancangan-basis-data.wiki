@@ -114,9 +114,7 @@ Meskipun menghasilkan record yang sama seperti `INNER JOIN` **dikebanyakan kasus
 SELECT pb.tanggal_lahir, pb.nama_depan 
 FROM pembeli pb
 INNER JOIN penjual pj
-ON pb.tanggal_lahir = pj.tanggal_lahir 
-#kondisi
-WHERE YEAR(pb.tanggal_lahir) = YEAR (pj.tanggal_lahir);
+ON pb.tanggal_lahir = pj.tanggal_lahir; #kondisi
 ```
 
 Output:
