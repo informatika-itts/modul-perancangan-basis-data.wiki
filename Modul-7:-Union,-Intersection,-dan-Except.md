@@ -158,23 +158,17 @@ SELECT ...])
 Contoh penggunaan `EXCEPT`:
 
 ```sql
-SELECT id_pembeli, nama_pembeli FROM pembeli
+SELECT id_pembeli FROM pembeli
+WHERE id_pembeli <= 10
 EXCEPT
-SELECT pembeli_id, nama_pembeli FROM pembelian
+SELECT id_penjual FROM penjual
+WHERE id_penjual >5;
 
 ```
 
 Output:
 
-```
-+------------+-------------------+
-| id_pembeli | nama_pembeli      |
-+------------+-------------------+
-| 3          | John Doe          |
-| 4          | Jane Smith        |
-+------------+-------------------+
-
-```
+![Screenshot 2023-11-13 235348](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/4a3b689b-55fd-4649-ba43-b0b2a207b734)
 
 Perhatikan bahwa *records* dengan `id_pembeli` 3 dan 4 muncul dalam hasil pertama, tetapi tidak ada dalam hasil kedua. Sebagai hasilnya, *records* ini akan ditampilkan dalam hasil akhir.
 
