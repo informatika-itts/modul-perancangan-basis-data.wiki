@@ -190,3 +190,120 @@ Beberapa hal penting yang perlu diperhatikan tentang `EXCEPT`:
 - [https://mariadb.com/kb/en/except/](https://mariadb.com/kb/en/except/)
 
 # Penugasan
+
+## 1. Bantu elang menyempurnakan algoritmanya!
+
+![Group_3](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/641f1501-1eed-4ffe-b4f1-526ec0e6c947)
+
+Elang merupakan seorang AI Engineer pada suatu platform toko online. Ia ditugaskan untuk membuat suatu algoritma yang dapat meningkatkan penjualan pada toko online tersebut. 
+
+Elang berfikir untuk membuat suatu algoritma yang dapat lebih sering menampilkan barang paling sering dibeli
+
+> Jika pembeli dengan jenis kelamin laki-laki lebih suka membeli barang mouse, maka pembeli baru atau pembeli lama yang berjenis kelamin laki laki pada beranda aplikasi toko onlinenya akan ditampilkan lebih banyak produk mouse. Begitu pula dengan jenis kelamin perempuan
+> 
+
+dan akan mengurangi untuk menampilkan barang yang paling jarang dibeli
+
+> jika jenis kelamin perempuan jarang beli topi maka diberanda pembeli yang berjenis kelamin perempuan akan menampilkan lebih sedikit produk topi. Begitu pula dengan jenis kelamin laki-laki
+> 
+
+Untuk menyempurnakan algoritma buatannya, Elang ingin mengetahui barang apa yang paling sering dan paling jarang dibeli oleh laki-laki serta yang paling sering dan paling jarang dibeli oleh perempuan. Bantu Elang untuk menemukan apa yang ia butuhkan untuk menyempurnakan algoritmanya.
+
+### output
+
+![Screenshot_2023-11-13_191031](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/02e23015-a28b-417b-9af2-23afd6bfc9e2)
+
+## 2. Bantu yuli agar tidak dimarahin atasannya!
+
+![Group_2_(2)](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/073a3cec-3f38-4798-a9b9-9f3fea6d8a61)
+
+Yuli sebagai admin toko online diberi tugas oleh atasannya untuk mencari penjual yang aktif melakukan transaksi dan memiliki rating toko yang baik. Bantu Yuli untuk menemukan penjual yang setiap bulannya dapat menjual lebih dari 20 barang dan memiliki rating toko 3 atau lebih, selama bulan Oktober dan November.
+
+### output
+
+![Screenshot_2023-11-13_190957](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/a6dea10a-05c9-4695-a288-c30d37698787)
+
+## 3. Bantuin DonGGGGGGGG!!!
+
+Terdapat soal seperti berikut :
+
+![Group_2](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/e3597aba-1d19-49f4-98a5-981ca10cfa30)
+
+> tampilkan pembeli yang tidak menilai produknya
+> 
+
+pada soal diatas diwajibkan untuk mahasiswa menggunakan query except yang telah diajarkan pada modul. dengan hasil query sebagai berikut :
+
+```sql
+select concat(nama_depan, ' ', nama_belakang) as nama, judul_produk, jumlah_pembelian, (jumlah_pembelian * produk.harga_produk) as total_biaya_pembelian from pembeli
+inner join pembelian on pembeli.id_pembeli = pembelian.pembeli_id
+inner join produk on pembelian.produk_id = produk.id_produk
+except
+select concat(nama_depan, ' ', nama_belakang) as nama, judul_produk, jumlah_pembelian, (jumlah_pembelian * produk.harga_produk) as total_biaya_pembelian from pembeli
+inner join pembelian on pembeli.id_pembeli = pembelian.pembeli_id
+inner join produk on pembelian.produk_id = produk.id_produk
+inner join penilaian p on pembelian.id_pembelian = p.pembelian_id
+order by nama asc;
+```
+
+dengan hasil output sebagai berikut :
+
+![Screenshot_2023-11-13_203415](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/562e6298-ae76-4d4a-9fe5-705d505e1f20)
+
+![Screenshot_2023-11-13_203426](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/ed7ac4c3-afe6-409e-903a-34f00fd5aa36)
+
+total row yang didapat adalah 197 row atau baris.
+
+padahal jika kita lihat pada banyak row select bagian atas 
+
+```sql
+select concat(nama_depan, ' ', nama_belakang) as nama, judul_produk, jumlah_pembelian, (jumlah_pembelian * produk.harga_produk) as total_biaya_pembelian from pembeli
+inner join pembelian on pembeli.id_pembeli = pembelian.pembeli_id
+inner join produk on pembelian.produk_id = produk.id_produk
+```
+
+terdapat 583 row
+
+![Screenshot_2023-11-13_203832](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/9146888b-64ff-4fda-b471-f6789fd4adce)
+
+sedangkan select bagian bawah 
+
+```sql
+select concat(nama_depan, ' ', nama_belakang) as nama, judul_produk, jumlah_pembelian, (jumlah_pembelian * produk.harga_produk) as total_biaya_pembelian from pembeli
+inner join pembelian on pembeli.id_pembeli = pembelian.pembeli_id
+inner join produk on pembelian.produk_id = produk.id_produk
+inner join penilaian p on pembelian.id_pembelian = p.pembelian_id
+```
+
+terdapat 385 row
+
+![Screenshot_2023-11-13_203940](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/27df90ea-3a97-4f98-b386-d447a40c36ec)
+
+padahal konsep except adalah ( jumlah row select bagian atas ) - (  jumlah row select bagian bawah ) jadi jika menganut tersebut maka 583 - 385 = 198 row. Maka seharusnya data yang tampil pada hasil except tadi adalah 198 row, tetapi yang terjadi adalah hanya muncul sebanyak 197 row.
+
+jika kamu menyimak dan mengerjakan modul 4 terdapat soal yang sama persis dengan jawaban sebagai berikut :
+
+```sql
+SELECT
+    CONCAT(pembeli.nama_depan, ' ', pembeli.nama_belakang) AS nama,
+    produk.judul_produk,
+    pembelian.jumlah_pembelian,
+    (pembelian.jumlah_pembelian * produk.harga_produk) AS total_biaya_pembelian
+FROM
+    pembeli
+INNER JOIN pembelian ON pembeli.id_pembeli = pembelian.pembeli_id
+INNER JOIN produk ON pembelian.produk_id = produk.id_produk
+LEFT JOIN penilaian p ON pembelian.id_pembelian = p.pembelian_id
+WHERE
+    p.pembelian_id IS NULL
+order by nama asc;
+```
+
+pada query diatas akan menghasilkan 198 row juga untuk barang dan orang yang pembeliannya tidak terdapat penilaiaan. namun jika query except hanya menampilkan 197 row untuk barang dan orang yang pembeliannya tidak terdapat penilaiaan.
+
+### Analisislah!
+
+- apa masalah dari query except atau data dari database tersebut
+- berikann bukti masalah apa yang terdapat pada query atau data tersebut
+- berikan solusi agar query except tersebut dapat menampilkan 198 row
+- berikan alasan atau bukti dari solusi yang kamu berikan (kenapa menggunakan solusi itu untuk menangani masalah itu)
