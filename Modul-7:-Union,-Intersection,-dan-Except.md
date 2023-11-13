@@ -6,6 +6,8 @@
 
 # 1. Union
 
+![Group 4](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/75a2103f-237c-4b87-a37a-e32b6ba8beee)
+
 `UNION` digunakan untuk menggabungkan hasil dari beberapa pernyataan`select` menjadi satu set hasil tunggal. Secara *default*, union akan mengembalikan nilai `DISTINCT`, jika ingin mengembalikan nilai yang duplikat gunakan `UNION ALL`.
 
 ```sql
