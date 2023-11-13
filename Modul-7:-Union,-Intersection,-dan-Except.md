@@ -170,8 +170,6 @@ Output:
 
 ![Screenshot 2023-11-13 235348](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/142095595/4a3b689b-55fd-4649-ba43-b0b2a207b734)
 
-Perhatikan bahwa *records* dengan `id_pembeli` 3 dan 4 muncul dalam hasil pertama, tetapi tidak ada dalam hasil kedua. Sebagai hasilnya, *records* ini akan ditampilkan dalam hasil akhir.
-
 Beberapa hal penting yang perlu diperhatikan tentang `EXCEPT`:
 
 - Jumlah kolom pada kedua pernyataan `SELECT` harus sama.
