@@ -103,11 +103,12 @@ Output:
 Meskipun menghasilkan record yang sama seperti `INNER JOIN` **dikebanyakan kasus**, `INTERSECT` dan `INNER JOIN` sangatlah berbeda, berikut adalah perbedaan `INTERSECT` dan `INNER JOIN`.
 
 1. Hasil yang dikembalikan.
-`INTERSECT` mengembalikan irisan *records* yang sama dari 2 atau lebih pernyataan `select`.
-`INNER JOIN` mengembalikan irisan ******records****** yang sama dari 2 atau lebih tabel yang digabungkan. Jadi, `INTERSECT` membandingkan baris-baris dari beberapa hasil `select`, sedangkan `INNER JOIN` membandingkan baris-baris dari beberapa tabel.
+
+    `INTERSECT` mengembalikan irisan *records* yang sama dari 2 atau lebih pernyataan `select`. `INNER JOIN` mengembalikan irisan ******records****** yang sama dari 2 atau lebih tabel yang digabungkan. Jadi, `INTERSECT` membandingkan baris-baris dari beberapa hasil `select`, sedangkan `INNER JOIN` membandingkan baris-baris dari beberapa tabel.
 
 2. `INTERSECT` melakukan perbandingan pada semua kolom, `INNER JOIN` melakukan perbandingan pada kolom yang ditentukan.
-`INNER JOIN` hanya akan membandingkan baris-baris dari kolom tanggal lahir karena pengkondisiannya hanya dilakukan untuk kolom tanggal_lahir.
+
+    `INNER JOIN` hanya akan membandingkan baris-baris dari kolom tanggal lahir karena pengkondisiannya hanya dilakukan untuk kolom tanggal_lahir.
 
 ```sql
 SELECT pb.tanggal_lahir, pb.nama_depan 
