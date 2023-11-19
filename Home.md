@@ -26,3 +26,29 @@ Repository ini berisi modul-modul praktikum mata kuliah Perancangan Basis Data P
 - Operator Logika
 - Operator String
 - Operator Tanggal dan Waktu
+## [MODUL 6 : Column Function and Grouping](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-6:-Column-Function-dan-Grouping.)
+- Fungsi Group
+- Fungsi Count
+- Fungsi AVG dan SUM
+- GROUP BY
+- HAVING Clause
+- Fungsi Karakter/String
+- Fungsi Bilangan
+- Fungsi Tanggal
+## [MODUL 7 : Union, Intersection, dan Except](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-7:-Union,-Intersection,-dan-Except.)
+- Union
+- Intersection
+- Except
+## [MODUL 8 : Subquery](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-8-:-Subquery.)
+- Scalar Subquery
+- Row Subquery
+- Subquery and ALL, ANY, EXISTS
+- Subquery in FROM clause
+
+
+
+
+
+
+
+
