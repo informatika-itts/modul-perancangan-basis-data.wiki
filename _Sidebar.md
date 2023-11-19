@@ -6,3 +6,4 @@
 * [Modul 5 : Operator](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-5-:-Operator.)
 * [Modul 6: Column Function and Grouping](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-6:-Column-Function-dan-Grouping)
 * [Modul 7: Union, Intersection, dan Except](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-7:-Union,-Intersection,-dan-Except)
+* [Modul 8: Subquery](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-8-:-Subquery)
