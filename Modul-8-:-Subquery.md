@@ -127,6 +127,12 @@ Subquery yang menggunakan key ALL akan menghasilkan nilai  `true` jika perband
 Syntax : 
 
 ```sql
+scalar_expression comparison_operator ALL <Table subquery>
+```
+- `scalar_expression` mungkin ekspresi apa pun yang mengevaluasi ke single value.
+- `comparison_operator` adalah salah satu dari operasi: `=`, `>`, `<`, `>=`, `<=`, `<>` atau `!=`
+
+```sql
 SELECT column
 FROM  table1
 WHERE  column OPERATOR ALL (
@@ -152,8 +158,6 @@ Hasil :
 
 mencari pembelian dengan jumlah_pembelian lebih rendah dari semua jumlah_pembelian dalam pembelian lainnya.
 
-- `scalar_expression` mungkin ekspresi apa pun yang mengevaluasi ke single value.
-- `comparison_operator` adalah salah satu dari operasi: `=`, `>`, `<`, `>=`, `<=`, `<>` atau `!=`
 
 **`ALL`** mengembalikan:
 
@@ -171,6 +175,8 @@ Syntax :
 ```sql
 scalar_expression comparison_operator ANY <Table subquery>
 ```
+- `scalar_expression` mungkin ekspresi apa pun yang mengevaluasi ke single value.
+- `comparison_operator` adalah salah satu dari operasi: `=`, `>`, `<`, `>=`, `<=`, `<>` or `!=`
 
 ```sql
 SELECT column
@@ -197,8 +203,6 @@ WHERE jumlah_pembelian > ANY (
 
 mencari pembelian yang memiliki jumlah_pembelian lebih tinggi daripada setidaknya satu pembelian lainnya yang memiliki nilai jumlah_pembelian yang tidak NULL.
 
-- `scalar_expression` mungkin ekspresi apa pun yang mengevaluasi ke single value.
-- `comparison_operator` adalah salah satu dari operasi: `=`, `>`, `<`, `>=`, `<=`, `<>` or `!=`
 
 **`ANY`** mengembalikan:
 
