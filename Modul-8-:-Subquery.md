@@ -290,5 +290,10 @@ Hasilnya
 Catatan : Menggunakan database modul 7.
 
 1. Andi ingin mengetahui daftar pembelian produk dengan harga paling mahal. (clue row subquery, join tabel)
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/9c53e1da-f130-449b-b206-61523373e353)
+
 2. Tampilkan judul produk dan harga produk dari produk yang memiliki harga produk lebih tinggi daripada harga produk dengan id_produk 3 (clue subquery any)
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/fd5dcf13-bfb3-464a-ad4e-0276ef651d9a)
+
 3. Tampilkan rata-rata total penjualan harian pada tanggal 18-10-2023 (clue subquery in from clause)
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/27fdacc4-e682-48a4-a9b2-13b44fa7e7d4)
