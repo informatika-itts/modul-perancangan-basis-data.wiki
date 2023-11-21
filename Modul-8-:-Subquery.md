@@ -284,3 +284,11 @@ WHERE
 Hasilnya 
 
 ![Untitled 4](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/96160369/d028cec1-f311-45eb-9127-83d2633d494e)
+
+# Soal!
+
+Catatan : Menggunakan database modul 7.
+
+1. Andi ingin mengetahui daftar pembelian produk dengan harga paling mahal. (clue row subquery, join tabel)
+2. Tampilkan judul produk dan harga produk dari produk yang memiliki harga produk lebih tinggi daripada harga produk dengan id_produk 3 (clue subquery any)
+3. Tampilkan rata-rata total penjualan harian pada tanggal 18-10-2023 (clue subquery in from clause)
