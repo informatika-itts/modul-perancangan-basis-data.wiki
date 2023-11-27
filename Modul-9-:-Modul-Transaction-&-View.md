@@ -46,7 +46,7 @@ Lalu, seandainya kita ingin menghapus data pada suatu tabel. Ada query seperti b
 
 Apa yang terjadi? Apakah datanya terhapus? Apa alasannya? Jika ada yang salah apa kira-kira solusinya? Silahkan dijawab ya :)
 
-# Beberapa commit yang tidak dapat di Rollback
+# Data Definition Language tidak dapat di Rollback
 Di MySQL, beberapa pernyataan tidak dapat dibatalkan. Pernyataan DDL seperti ```CREATE DATABASE``` atau ```DROP DATABASE```, ```CREATE TABLE```, ```ALTER``` atau ```DROP TABLE```. Anda harus merancang transaksi tanpa pernyataan ini.
 
 
