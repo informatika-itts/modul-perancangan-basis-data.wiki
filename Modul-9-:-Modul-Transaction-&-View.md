@@ -9,33 +9,33 @@ Jika kegagalan terjadi, perintah ROLLBACK harus dilakukan untuk mengembalikan se
 
 Sintaks : 
 
--- Memulai transaksi
+*  Memulai transaksi
 ```START TRANSACTION;```
 
--- Jika ada perintah SQL lain yang ingin ditambahkan, letakkan di sini
+* Jika ada perintah SQL lain yang ingin ditambahkan, letakkan di sini
 
--- Jika semua perintah dijalankan tanpa masalah, lakukan commit
+* Jika semua perintah dijalankan tanpa masalah, lakukan commit
 ```COMMIT;```
 
--- Jika terjadi masalah, lakukan rollback untuk membatalkan perubahan
+* Jika terjadi masalah, lakukan rollback untuk membatalkan perubahan
 ```ROLLBACK;```
 
 Contoh penggunaan :
 
--- Memulai transaksi
+* Memulai transaksi
 ```START TRANSACTION;```
 
--- Jalankan perintah SQL di dalam transaksi
+* Jalankan perintah SQL di dalam transaksi
 ```
 INSERT INTO nama_tabel (kolom1, kolom2) VALUES ('nilai1', 'nilai2');
 UPDATE nama_tabel SET kolom1 = 'nilai_baru' WHERE kondisi;
 DELETE FROM nama_tabel WHERE kondisi;
 ```
 
--- Jika semua perintah dijalankan tanpa masalah, lakukan commit
+* Jika semua perintah dijalankan tanpa masalah, lakukan commit
 ```COMMIT;```
 
--- Jika terjadi masalah, lakukan rollback untuk membatalkan perubahan
+* Jika terjadi masalah, lakukan rollback untuk membatalkan perubahan
 ```ROLLBACK;```
 
 Lalu, seandainya kita ingin menghapus data pada suatu tabel. Ada query seperti berikut: 
@@ -69,35 +69,37 @@ RELEASE SAVEPOINT identifier
 
 Contoh penerapan SAVEPOINT dan ROLLBACK TO SAVEPOINT : 
 
--- Buat tabel pegawai
+* Buat tabel pegawai
 ```
 CREATE TABLE pegawai (
     id INT NOT NULL PRIMARY KEY,
     nama VARCHAR(255) NOT NULL
 );
 ```
--- Masukkan data ke tabel pegawai
-```INSERT INTO pegawai (id, nama) VALUES (1, 'Andi'), (2, 'Budi'), (3, 'Cici');```
+* Masukkan data ke tabel pegawai
+```
+INSERT INTO pegawai (id, nama) VALUES (1, 'Andi'), (2, 'Budi'), (3, 'Cici');
+```
 
--- Buat savepoint
+* Buat savepoint
 ```SAVEPOINT awal;```
 
--- Ubah data pegawai
+* Ubah data pegawai
 ```
 UPDATE pegawai SET nama = 'Aldi' WHERE id = 1;
 UPDATE pegawai SET nama = 'Budi Budi' WHERE id = 2;
 ```
 
--- Rollback ke savepoint
+* Rollback ke savepoint
 ```ROLLBACK TO awal;```
 
--- Cek data pegawai
+* Cek data pegawai
 ```SELECT * FROM pegawai;```
 
 
 Contoh penerapan RELEASE SAVEPOINT : 
 
--- Buat tabel pegawai
+* Buat tabel pegawai
 ```
 CREATE TABLE pegawai (
     id INT NOT NULL PRIMARY KEY,
@@ -105,28 +107,32 @@ CREATE TABLE pegawai (
 );
 ```
 
--- Masukkan data ke tabel pegawai
-```INSERT INTO pegawai (id, nama) VALUES (1, 'Andi'), (2, 'Budi'), (3, 'Cici');```
+* Masukkan data ke tabel pegawai
+```
+INSERT INTO pegawai (id, nama) VALUES (1, 'Andi'), (2, 'Budi'), (3, 'Cici');
+```
 
--- Buat savepoint
+* Buat savepoint
 ```
 SAVEPOINT awal;
 ```
 
--- Ubah data pegawai
+* Ubah data pegawai
 ```
 UPDATE pegawai SET nama = 'Aldi' WHERE id = 1;
 UPDATE pegawai SET nama = 'Budi Budi' WHERE id = 2;
 ```
 
--- Rollback ke savepoint
+* Rollback ke savepoint
 ```ROLLBACK TO awal;```
 
--- Hapus savepoint
+* Hapus savepoint
 ```RELEASE SAVEPOINT awal;```
 
--- Cek apakah savepoint masih ada
-```SELECT * FROM pg_catalog.pg_savepoints;```
+* Cek apakah savepoint masih ada
+```
+SELECT * FROM pg_catalog.pg_savepoints;
+```
 
 # LOCK dan UNLOCK
 Lock adalah mekanisme yang mencegah pengguna lain untuk mengubah data yang sedang diubah oleh pengguna saat ini. Hal ini penting untuk memastikan integritas dan konsistensi data.
@@ -192,10 +198,25 @@ Gunakan database modul minggu lalu
 
 
 
-1. Masukkan produk baru menggunakan Transaction berdasarkan data gambar berikut ini :
+1. Masukkan produk baru menggunakan Transaction berdasarkan data gambar berikut ini (SERTAKAN SINTAKSNYA) :
 
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/43565892/a37b8f9c-320d-4721-879b-9c07e0c0fae0)
 
-2. Buatlah view dari tabel produk yang berisi kolom id_produk, judul_produk, dan harga_produk!
+output: 
 
-3. Tampilkan rata-rata jumlah_pembelian dari view tabel pembelian pada bulan November saja! (Hint : Buat view nya dulu, baru kerjakan soalnya)
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/43565892/e9de9e50-4c0c-461e-b9be-54e16f8e615d)
+
+
+2. Buatlah view dari tabel produk yang berisi kolom id_produk, judul_produk, dan harga_produk! SERTAKAN SINTAKSNYA
+
+output:
+
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/43565892/9417d82c-2eca-4f5d-9b58-0b6f21072952)
+
+
+3. Tampilkan rata-rata jumlah_pembelian dari view tabel pembelian pada bulan November saja! SERTAKAN SINTAKSNYA (Hint : Buat view nya dulu, baru kerjakan soalnya)
+
+output:
+
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/43565892/7612386f-e1a9-48bf-ae90-16090af8165d)
+
