@@ -8,3 +8,4 @@
 * [Modul 7: Union, Intersection, dan Except](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-7:-Union,-Intersection,-dan-Except)
 * [Modul 8: Subquery](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-8-:-Subquery)
 * [Modul 9 : Transaction & View](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-9-:-Modul-Transaction-&-View)
+* [Modul 10 : Programming-&-Customizing-MariaDB](https://github.com/informatika-itts/modul-perancangan-basis-data/wiki/Modul-10:-Programming-&-Customizing-MariaDB)
