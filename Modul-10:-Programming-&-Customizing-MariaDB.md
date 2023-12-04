@@ -323,6 +323,74 @@ END REPEAT;
 
 Pada contoh diatas kita akan melakukan perulangan yang menambahkan nilai variabel `v1` dengan 1 sampai nilai `v1` > 10. Jadi perulangan akan berhenti jika `v1` > 10 bernilai `TRUE`.
 
+************CURSOR************
+
+Pada mariadb keyword ini digunakan untuk mengiterasi tiap tiap row tanpa perlu menggunakan keyword looping seperti for dll. Jadi penggunaan keyword ini dapat mempermudah kita untuk melakukan pengeditan atau perubahan pada tiap-tiap baris/row jika dibutuhkan
+
+```sql
+CREATE TABLE c1(i INT);
+
+CREATE TABLE c2(i INT);
+
+CREATE TABLE c3(i INT);
+
+DELIMITER //
+
+CREATE PROCEDURE p1()
+BEGIN
+  -- variabel done digunakan untuk mengetahui apakah row sudah habis atau belum
+  DECLARE done INT DEFAULT FALSE;
+  -- variabel x dan y digunakan untuk operasi
+  DECLARE x, y INT;
+  -- variabel cur1 digunakan untuk memberitahu cursor kolom mana yang mau diiterasi
+  DECLARE cur1 CURSOR FOR SELECT i FROM test.c1;
+  -- variabel cur2 digunakan untuk memberitahu cursor kolom mana yang mau diiterasi
+  DECLARE cur2 CURSOR FOR SELECT i FROM test.c2;
+  -- menggunakan error handler dimana ketika row habis maka pengqueryan tetap berlanjut dan variabel done di set ke true
+  DECLARE CONTINUE HANDLER FOR NOT FOUND SET done = TRUE;
+
+  -- open cursor digunakan untuk menjalankan cursor yang telah dibuat
+  OPEN cur1;
+  OPEN cur2;
+
+  -- menggunakan keyword loop untuk looping
+  read_loop: LOOP
+    -- data yang didapatkan dari cur1 atau cur2 akan dimasukkan kedalam variabel
+    FETCH cur1 INTO x;
+    FETCH cur2 INTO y;
+    IF done THEN
+      LEAVE read_loop;
+    END IF;
+    IF x < y THEN
+      INSERT INTO test.c3 VALUES (x);
+    ELSE
+      INSERT INTO test.c3 VALUES (y);
+    END IF;
+  END LOOP;
+
+  -- jangan lupa untuk menutup cursor yang telah kita buat
+  CLOSE cur1;
+  CLOSE cur2;
+END; //
+
+DELIMITER ;
+
+INSERT INTO c1 VALUES(5),(50),(500);
+
+INSERT INTO c2 VALUES(10),(20),(30);
+
+CALL p1;
+
+SELECT * FROM c3;
++------+
+| i    |
++------+
+|    5 |
+|   20 |
+|   30 |
++------+
+```
+
 ### 4. Error Handler
 
 key word ini mirip seperti try catch. Jadi keyword ini berfungsi untuk suatu kondisi error dan penangannya bagaimana. Fungsi yang disediakan oleh mariadb ada 3 yaitu
