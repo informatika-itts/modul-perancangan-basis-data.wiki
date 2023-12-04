@@ -34,7 +34,7 @@ END
 
 `BEGIN` dan `END` juga dapat dibuat dalam bentuk *******nested*******. Setiap blok `BEGIN` dan `END` dapat membuat variabel lokal yang hanya dapat diakses dalam blok tersebut.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/c85b5806-a785-4b8d-8eb7-bce9b9088f96/Untitled.png)
+![Untitled](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/7b437073-f908-4402-bf18-2cdbccb06f31)
 
 Dapat dilihat pada gambar, pada outer block dideklarasi variabel bernama `x` dengan tipe TINYINT. Lalu, pada inner block dideklarasi kembali variabel bernama `x` dengan tipe CHAR serta dideklarasi variabel bernama `y`. Ketika dilakukan select dalam inner block maka yang diambil adalah nilai `x` yang baru (bertipe CHAR). Ketika dilakukan select dalam outer block maka `x` akan kembali bertipe TINYINT karena variabel `x` yang bertipe CHAR hanya dapat diakses pada inner block, begitu pula dengan variabel y yang hanya dapat diakses pada Inner block. Jika `x` tidak dideklarasi dalam inner block maka `x` tetap dapat diakses pada inner block. Jadi, inner block dapat menggunakan variabel dari outer block namun outer block tidak dapat menggunakan variabel dari inner block.
 
@@ -104,7 +104,7 @@ SELECT nama;
 
 Output:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/eb3995ce-a42c-471b-84ed-989e67e9ed53/Untitled.png)
+![Untitled 1](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/31e44fec-f69e-4532-a186-6d33819459e8)
 
 atau jika kita ingin mengisi variabel dari nilai suatu kolom pada tabel, maka bisa menggunakan sintaks berikut.
 
@@ -119,7 +119,7 @@ Pada contoh di atas, kita mengisi variabel `nama` dengan kolom `nama_depan` dari
 
 Output:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/baf3702d-342f-47f6-8ab7-2e8f9ce9f94e/Untitled.png)
+![Untitled 2](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/afe88443-fed2-4952-877f-89c966c3f773)
 
 Selain menggunakan `SET` kita juga dapat menggunakan `SELECT INTO` untuk memberi nilai pada suatu variabel.
 
@@ -134,7 +134,7 @@ Pada contoh di atas terdapat variabel dengan nama `nama1` dan `nama2` , lalu kit
 
 Output:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/363c8204-5812-4af8-bd8d-1e5b540f0b3c/Untitled.png)
+![Untitled 3](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/30b43a16-69ee-4819-b243-c56ccd521e5b)
 
 ****************Mengubah Tipe Data Variabel****************
 
@@ -148,7 +148,7 @@ Kita ingin mengubah tipe data variabel `nama` yang tadinya sama dengan kolom `na
 
 Output:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/a8a0031e-619f-4fe0-85da-5ada84c5b59c/Untitled.png)
+![Untitled 4](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/aab5ff11-5845-47ab-806d-96facb9ac5cf)
 
 ### 2. Kondisi
 
@@ -184,7 +184,7 @@ END IF;
 
 Output:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/3de6652e-7202-4e95-80d9-78e18928701c/Untitled.png)
+![Untitled 5](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/f60eac9e-f556-448c-99ce-f3a9207eaa4a)
 
 ******************CASE WHEN******************
 
@@ -638,15 +638,15 @@ INSERT INTO penilaian (nilai_produk) VALUES (10)
 
 Maka akan tampil pesan error seperti berikut.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/06e24c11-5a8d-42bb-b946-0d5c5ed9face/Untitled.png)
+![Untitled 6](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/6246c167-6df7-4dd7-bb1d-67ac746c0de3)
 
 Contoh penggunaan `AFTER` pada `TRIGGER`. Misalkan terdapat tabel `t1` dengan isi data sebagai berikut.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/346beca4-0240-47c4-8ec1-eb32c6510c4e/Untitled.png)
+![Untitled 7](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/5ba951c1-3aab-4f32-bb02-2133a38cc3be)
 
 dan terdapat tabel `t2` dengan isi data yang merepresentasikan jumlah data yang ada pada tabel `t1`.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/cd928c63-6c74-4f2b-88e1-9603cbfafa78/Untitled.png)
+![Untitled 8](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/5e7ca138-58da-48fd-991c-b12bf26a6ebf)
 
 Jika kita memasukkan data baru ke tabel `t1` maka jumlah datanya akan menjadi 5 namun tabel `t2` tetap berisikan 4. Bagaimana cara agar membuat tabel `t2` dapat ter-update secara ******************otomatis******************? Kita dapat menggunakan `AFTER` untuk mengatasi masalah ini.
 
@@ -674,7 +674,7 @@ INSERT INTO t1 VALUES (5);
 
 Maka tabel `t2` akan otomatis terupdate.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/0e615b90-92f5-4bc2-84cc-61807e005f2c/a3b8ce9c-df6e-46d2-bfc0-5e8a4ea54906/Untitled.png)
+![Untitled 9](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/108219818/97337f73-8ad1-4ded-a8e0-56cb3256aa4d)
 
 Kita dapat melihat seluruh `TRIGGER` yang telah kita buat dengan cara berikut.
 
