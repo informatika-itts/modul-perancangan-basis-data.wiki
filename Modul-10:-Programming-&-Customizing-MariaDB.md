@@ -835,8 +835,8 @@ https://mariadb.com/kb/en/programming-customizing-mariadb/
 
 1. buatlah fungsi untuk mengitung banyaknya pendapatan tiap bulan pada penjual. fungsi harus memiliki parameter id untuk id penjual yang dicari dan bulan yang dicari.
 
-![Untitled](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/6e80640b-e2ac-4ae7-8078-9ec067e071eb)
-![Untitled](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/ef9a9df3-aeab-4cb1-ac3e-368df7a6b4df)
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/49588c79-1597-4545-a6b4-6b22c1812469)
+
 
 2. buatlah procedure untuk melakukan input data pembelian baru dan penilaian baru. jika id pembeli tidak cocok maka tampilkan kesalahan di hasil console. jika rating diisi null atau 0 maka insert data pada penilaian tidak dijalankan dan jika rating diisi lebih dari 5 maka tampilkan error.
 
