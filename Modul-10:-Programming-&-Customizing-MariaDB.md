@@ -836,7 +836,7 @@ https://mariadb.com/kb/en/programming-customizing-mariadb/
 1. buatlah fungsi untuk mengitung banyaknya pendapatan tiap bulan pada penjual. fungsi harus memiliki parameter id untuk id penjual yang dicari dan bulan yang dicari.
 
 ![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/49588c79-1597-4545-a6b4-6b22c1812469)
-
+![Untitled (5)](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/5b9bbd14-e58d-49ba-868b-8f217b378a15)
 
 2. buatlah procedure untuk melakukan input data pembelian baru dan penilaian baru. jika id pembeli tidak cocok maka tampilkan kesalahan di hasil console. jika rating diisi null atau 0 maka insert data pada penilaian tidak dijalankan dan jika rating diisi lebih dari 5 maka tampilkan error.
 
@@ -846,4 +846,7 @@ https://mariadb.com/kb/en/programming-customizing-mariadb/
 
 3. buatlah event untuk menambahkan tagihan pajak pada penjual setiap bulannya (hanya penjual yang mendapatkan penghasilan lebih dari 100,000 pada bulan tersebut) . besarnya pajak diambil dari 2,5% dari penghasilan bulanan. tambahkan kolom baru bernama tax (jika belum ada kolom tax) yang berisi pajak dari penjual.
 
-![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/e777ffe9-857e-4d2b-9603-2d83f405ae19)
+hasil perhitungan pajak pada bulan 11
+
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/aa4fd7a0-64b9-467b-abbf-032603e0a38c)
+
