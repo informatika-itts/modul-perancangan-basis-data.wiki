@@ -675,8 +675,10 @@ Pada contoh di atas, kita membuat fungsi tersimpan bernama `calculate_discount` 
 Terdapat beberapa komponen utama dalam trigger di MySQL:
 
 1. **Event**
+
 Event adalah peristiwa yang memicu eksekusi trigger. Peristiwa ini dapat berupa INSERT, UPDATE, DELETE, atau kombinasi dari ketiganya. 
 2. **Timing**
+
 Timing menentukan kapan trigger harus dijalankan. Dalam mariadb, ada dua timing yang dapat digunakan:
     - **BEFORE**: Trigger dijalankan sebelum operasi yang menyebabkan trigger diaktifkan.
     - **AFTER**: Trigger dijalankan setelah operasi yang menyebabkan trigger diaktifkan.
@@ -828,6 +830,11 @@ Kita dapat melihat seluruh `EVENT`yang telah kita buat dengan cara berikut.
 
 ```sql
 SELECT * FROM information_schema.events;
+```
+
+Untuk mengaktifkan `EVENT` agar dapat berjalan kita harus menjalankan sintaks berikut.
+```sql
+ALTER EVENT [nama_event] ENABLE;
 ```
 
 ## Documentation
