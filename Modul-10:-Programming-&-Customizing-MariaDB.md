@@ -427,7 +427,7 @@ DELIMITER //
 
 CREATE PROCEDURE handlerdemo ()
 BEGIN
-  DECLARE EXIT HANDLER FOR SQLSTATE '42S10'
+  DECLARE EXIT HANDLER FOR SQLSTATE '42S01'
     -- Handle SQLSTATE '42S01' (table already exists) error
     SELECT 'Table pembeli already exists' AS error_message;
 
@@ -465,7 +465,7 @@ DELIMITER //
 
 CREATE PROCEDURE handlerdemo ()
 BEGIN
-  DECLARE CONTINUE HANDLER FOR SQLSTATE '42S10'
+  DECLARE CONTINUE HANDLER FOR SQLSTATE '42S01'
     -- Handle SQLSTATE '42S01' (table already exists) error
     SELECT 'Table pembeli already exists' AS error_message;
 
@@ -489,6 +489,8 @@ DELIMITER ;
 
 CALL handlerdemo();
 ```
+
+> PASTIKAN KODE SQL STATE SESUAI DENGAN ERROR YANG KAMU DEKLARASIKAN
 
 ### 5. Compound Statements Outside of Stored programs
 
