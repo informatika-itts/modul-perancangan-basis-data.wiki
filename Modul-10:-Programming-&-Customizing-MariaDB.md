@@ -828,4 +828,7 @@ Kita dapat melihat seluruh `EVENT`yang telah kita buat dengan cara berikut.
 SELECT * FROM information_schema.events;
 ```
 
+## Documentation
+https://mariadb.com/kb/en/programming-customizing-mariadb/
+
 ## Soal
