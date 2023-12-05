@@ -844,4 +844,6 @@ https://mariadb.com/kb/en/programming-customizing-mariadb/
 ![Untitled (3)](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/36716f21-978e-4c2c-a160-18a8f8551420)
 ![Untitled (4)](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/f927f45c-ba59-4606-90b5-f211091a6fa3)
 
-3. buatlah event untuk menambahkan tagihan pajak pada penjual setiap bulannya (hanya penjual yang mendapatkan penghasilan lebih dari 100,000 pada bulan tersebut) . besarnya pajak diambil dari 2,5% dari penghasilan bulanan. 
+3. buatlah event untuk menambahkan tagihan pajak pada penjual setiap bulannya (hanya penjual yang mendapatkan penghasilan lebih dari 100,000 pada bulan tersebut) . besarnya pajak diambil dari 2,5% dari penghasilan bulanan. tambahkan kolom baru bernama tax (jika belum ada kolom tax) yang berisi pajak dari penjual.
+
+![image](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/e777ffe9-857e-4d2b-9603-2d83f405ae19)
