@@ -2,6 +2,8 @@
 
 Durasi Post-Test 3 Jam, mengikuti durasi praktikum.
 
+https://chat.whatsapp.com/ImwDutNfeB73P8vOTds1f8
+
 **1. Buatlah model database relasional berdasarkan gambar ERD di bawah :**
 
 ![Untitled](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/d31911da-c777-46dd-b8c5-89e128241618)
