@@ -19,7 +19,7 @@ Andi adalah calon pengusaha muda rupawan yang merintis bisnisnya dengan membuka 
 
 Kamu sebagai *******************Database Engineer,******************* bantu Andi untuk mengelola database **************Coffee Shop************** nya
 
-[view?usp=sharing](https://drive.google.com/file/d/1oOyE37_AeX_sTllmkN52qf0Gx23-ddwK/view?usp=sharing)
+[DATABASE NOMOR 2](https://drive.google.com/file/d/1oOyE37_AeX_sTllmkN52qf0Gx23-ddwK/view?usp=sharing)
 
 1. Andi ingin medapatkan data masing masing 3 pelanggan dengan pembelian terbanyak pada tanggal 9 dan 10 Desember 2023. dan sebagai apresiasi untuk pelanggan tersebut akan memberikan diskon sebesar 15%. 
     
