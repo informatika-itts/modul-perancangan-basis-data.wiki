@@ -6,10 +6,11 @@ Durasi Post-Test 3 Jam, mengikuti durasi praktikum.
 
 ![Untitled](https://github.com/informatika-itts/modul-perancangan-basis-data/assets/87690913/d31911da-c777-46dd-b8c5-89e128241618)
 
-Isi juga database yang sudah kamu buat berdasarkan ERD diatas, ketentuan pengisian database: 1. data tabel siswa menggunakan identitas pribadi
+Isi juga database yang sudah kamu buat berdasarkan ERD diatas, ketentuan pengisian database: 
+1. data tabel siswa menggunakan identitas pribadi
 2. pertabel minimal 3 data
 
-CHALAGE SOAL :
+CHALLENGE SOAL :
 
 tampilkan nilai terendah dan tertinggi dari salah satu siswa
 
